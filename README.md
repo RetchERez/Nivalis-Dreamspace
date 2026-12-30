@@ -6,6 +6,8 @@ Dreamspace: a small flying city you enter with a VR headset in your Nivalis Nigh
 
 **[Download v1.2](https://github.com/RetchERez/Nivalis-Dreamspace/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/nivalisnights/mods/144) · [Legal notice](LEGAL.md)
 
+![Dreamspace](images/screenshot-1.jpg)
+
 You need your own copy of Nivalis Nights. The game is not included.
 
 ---
